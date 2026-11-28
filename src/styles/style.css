@@ -285,6 +285,19 @@ footer {
     margin-top: 1rem;
 }
 
+.social-media-footer ul li{
+    list-style: none;
+}
+
+.social-media-footer ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+}
 
 @media(min-width:1070px){
     table td{
