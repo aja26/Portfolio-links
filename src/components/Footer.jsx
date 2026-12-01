@@ -5,7 +5,7 @@ export default function Footer() {
                 <div className="footer-title">
                     <h1>Let's work together!</h1>
                 </div>
-                
+                <hr></hr>
                 <div className="footer-bottom">
                     <div className="social-menu social-media-footer">
                     <ul>
