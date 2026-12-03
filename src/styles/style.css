@@ -279,7 +279,7 @@ canvas {
 
 footer {
     display: flex;
-    padding: 1rem 0rem 1rem 0.75rem;
+    padding: 2.5rem 0rem 1rem 0.75rem;
     background: black;
     color: white;
     margin-top: 1rem;
@@ -296,9 +296,16 @@ footer {
 
 .footer-container {
     display: flex;
+    flex-direction: column;
     align-items: center;
     width: 100%;
     justify-content: space-between;
+}
+
+footer hr{
+    width: 100%;
+    margin: 0.5rem 0;
+    border: 0.5px solid #262424;
 }
 
 @media(min-width:1070px){
