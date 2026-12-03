@@ -279,8 +279,8 @@ canvas {
 
 footer {
     display: flex;
-    padding: 2.5rem 0rem 1rem 0.75rem;
-    background: black;
+    padding: 2.5rem 0rem 1rem 1.75rem;
+    background: #1c1d1f;
     color: white;
     margin-top: 1rem;
 }
@@ -300,6 +300,21 @@ footer {
     align-items: center;
     width: 100%;
     justify-content: space-between;
+}
+
+footer button{
+    background-color: var(--primary);
+    border: 0;
+    padding: 0.5rem 1.5rem;
+    color: #FFF;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius:50%;
+    height: 10rem;
+    margin-top: -2rem;
+    letter-spacing: 0.05rem;
+    cursor: pointer;
 }
 
 footer hr{
@@ -332,9 +347,9 @@ footer hr{
         padding: 1rem 0.25rem;
    }
 
-   main {
+   /* main {
         width: 88%;
-    }
+    } */
 
     header ul li {
         font-size: 0.82rem;

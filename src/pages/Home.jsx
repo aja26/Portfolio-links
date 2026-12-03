@@ -11,7 +11,7 @@ export default function Home(){
       <h1>Home</h1>
 
       {/* three.js canvas */}
-      <div style={{ width: '100vw', height: '100vh' }}>
+      <div style={{ width: '90vw', height: '100vh' }}>
           <Canvas camera={{ position: [0, 0, 3], fov: 75 }}>
               <Box />
               <Box2 />
