@@ -416,4 +416,8 @@ footer hr{
     .contact-details-container {
         flex-direction: column-reverse;
     }
+
+    footer{
+        min-height: 5rem;
+    }
 }
