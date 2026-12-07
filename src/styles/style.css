@@ -324,6 +324,15 @@ footer hr{
     border: 0.5px solid #262424;
 }
 
+.footer-bottom{
+    width: 100%;
+}
+
+footer .copyright p{
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
 @media(min-width:1070px){
     table td{
         width: 20rem;
