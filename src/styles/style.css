@@ -329,8 +329,10 @@ footer hr{
 }
 
 footer .copyright p{
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     margin-top: 0.5rem;
+    color: #8d8d8d;
+    letter-spacing: 0.1rem;
 }
 
 @media(min-width:1070px){
