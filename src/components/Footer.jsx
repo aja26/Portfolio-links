@@ -3,9 +3,13 @@ export default function Footer() {
         <footer>
             <div className="footer-container">
                 <div className="footer-title">
-                    <h1>Let's work together!</h1>
+                    <h1>Let's work<br></br> together!</h1>
                 </div>
                 <hr></hr>
+                <div className="contact-info">
+                    <p>phone number</p>
+                    <p>email address</p>
+                </div>
                 <button className="footer-button">Get in Touch</button>
                 <div className="footer-bottom">
                     <div className="social-menu social-media-footer">

@@ -280,14 +280,15 @@ canvas {
 footer {
     display: flex;
     min-height: 10rem;
-    padding: 2.5rem 0rem 1rem 1.75rem;
+    padding: 4rem 0rem 1rem 2rem;
     background: #1c1d1f;
     color: white;
     margin-top: 1rem;
 }
 
 footer h1{
-    font-size: 3rem;
+    font-size: 4rem;
+    line-height: 3.75rem;
     margin-bottom: 0.5rem;
 }
 
@@ -327,8 +328,8 @@ footer button{
 
 footer hr{
     width: 100%;
-    margin: 0.5rem 0;
-    border: 0.5px solid #262424;
+    margin: 1.5rem 0;
+    border: 0.5px solid #434141;
 }
 
 .footer-bottom{
