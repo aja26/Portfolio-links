@@ -23,7 +23,7 @@ export default function Footer() {
                     </ul>
                 </div>
                 <div className="copyright">
-                    <p>&copy; {new Date().getFullYear()} My Portfolio. All rights reserved.</p>
+                    <p>&copy; {new Date().getFullYear()} Web domain. All rights reserved.</p>
                 </div>
 
                 </div>
