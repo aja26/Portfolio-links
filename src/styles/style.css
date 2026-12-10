@@ -280,7 +280,7 @@ canvas {
 footer {
     display: flex;
     height: 40rem;
-    padding: 4rem 0rem 1rem 2rem;
+    padding: 7rem 5rem 0 5rem;
     background: #1c1d1f;
     color: white;
     margin-top: 1rem;
@@ -310,6 +310,8 @@ footer h1{
 
 footer button{
     background-color: var(--primary);
+    position: relative;
+    z-index: 1;
     border: 0;
     padding: 0.5rem 1.5rem;
     color: #FFF;
@@ -320,7 +322,7 @@ footer button{
     border-radius:50%;
     height: 10rem;
     width: 10rem;
-    margin-top: -15rem;
+    top: -12rem;
     margin-right: 25%;
     letter-spacing: 0.05rem;
     cursor: pointer;
@@ -328,19 +330,22 @@ footer button{
 
 footer hr{
     width: 100%;
-    margin: 1.5rem 0;
+    margin: 4rem 0 1rem;
     border: 0.5px solid #434141;
 }
 
 .contact-info {
     width: fit-content;
+    display: flex;
+    margin-top: 3rem;
+    gap: 1rem;
 }
 
 .contact-info p{
     border : 1px solid #434141;
-    padding: 0.75rem 1.5rem;
+    padding: 1.35rem 2.5rem;
     margin-bottom: 1rem;
-    border-radius: 1.5rem;
+    border-radius: 2.5rem;
 }
 
 .footer-bottom{
