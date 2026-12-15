@@ -279,7 +279,7 @@ canvas {
 
 footer {
     display: flex;
-    height: 40rem;
+    height: 38rem;
     padding: 7rem 5rem 0 5rem;
     background: #1c1d1f;
     color: white;
@@ -289,7 +289,7 @@ footer {
 footer h1{
     font-size: 4rem;
     line-height: 3.75rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.1rem;
 }
 
 .social-media-footer ul li{
@@ -306,11 +306,20 @@ footer h1{
     flex-direction: column;
     width: 100%;
     justify-content: space-between;
+    position: relative;
+}
+
+.contact-info {
+    width: fit-content;
+    display: flex;
+    margin-top: 3rem;
+    gap: 1rem;
+    position: relative;
 }
 
 footer button{
     background-color: var(--primary);
-    position: relative;
+    position: absolute;
     z-index: 1;
     border: 0;
     padding: 0.5rem 1.5rem;
@@ -320,9 +329,9 @@ footer button{
     text-transform: uppercase;
     font-weight: 600;
     border-radius:50%;
-    height: 15rem;
-    width: 10rem;
-    top: -14rem;
+    height: 11rem;
+    width: 11rem;
+    top: 8rem;
     margin-right: 25%;
     letter-spacing: 0.05rem;
     cursor: pointer;
@@ -330,15 +339,8 @@ footer button{
 
 footer hr{
     width: 100%;
-    margin: 4rem 0 1rem;
+    margin: 3rem 0 0.5rem;
     border: 0.5px solid #434141;
-}
-
-.contact-info {
-    width: fit-content;
-    display: flex;
-    margin-top: 3rem;
-    gap: 1rem;
 }
 
 .contact-info p{
