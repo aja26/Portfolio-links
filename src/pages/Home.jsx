@@ -7,18 +7,22 @@ export default function Home(){
 
     <div className="main-container home-container">
 
-      <section className="home-intro"></section>
-      <h1>Home</h1>
+      <section className="home-intro">
+        <h1>Home</h1>
 
-      {/* three.js canvas */}
-      <div style={{ width: '90vw', height: '100vh' }}>
-          <Canvas camera={{ position: [0, 0, 3], fov: 75 }}>
-              <Box />
-              <Box2 />
-              <Box3 />
-              <Sphere />
-          </Canvas>
-      </div>
+        {/* three.js canvas */}
+        <div style={{ width: '90vw', height: '100vh' }}>
+            <Canvas camera={{ position: [0, 0, 3], fov: 75 }}>
+                <Box />
+                <Box2 />
+                <Box3 />
+                <Sphere />
+            </Canvas>
+        </div>
+      </section>
+  
+
+      
     </div>
 
     <Footer />
