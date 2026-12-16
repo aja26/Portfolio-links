@@ -312,7 +312,6 @@ footer h1{
 .contact-info {
     width: fit-content;
     display: flex;
-    margin-top: 3rem;
     gap: 1rem;
     position: relative;
 }
@@ -331,7 +330,7 @@ footer button{
     border-radius:50%;
     height: 11rem;
     width: 11rem;
-    top: 8rem;
+    top: 6rem;
     margin-right: 25%;
     letter-spacing: 0.05rem;
     cursor: pointer;
@@ -339,7 +338,6 @@ footer button{
 
 footer hr{
     width: 100%;
-    margin: 3rem 0 0.5rem;
     border: 0.5px solid #434141;
 }
 

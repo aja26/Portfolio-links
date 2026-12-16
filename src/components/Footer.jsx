@@ -7,7 +7,7 @@ export default function Footer() {
                 </div>
                 <hr></hr>
                 <div className="contact-info">
-                    <p>07572221188</p>
+                    <p>+447572221188</p>
                     <p>email address</p>
                 </div>
                 <button className="footer-button">Get in Touch</button>
