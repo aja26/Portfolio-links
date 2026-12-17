@@ -20,12 +20,9 @@ export default function Home(){
             </Canvas>
         </div>
       </section>
-  
-
-      
     </div>
 
-    <Footer />
+    <Footer></Footer>
     
     </>
 
