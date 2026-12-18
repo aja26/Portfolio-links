@@ -9,6 +9,7 @@
 
 :root{
     --primary: rgb(101, 225, 239);
+    --secondary: rgb(244, 246, 216);
 }
 
 div#root {
@@ -334,6 +335,12 @@ footer button{
     margin-right: 25%;
     letter-spacing: 0.05rem;
     cursor: pointer;
+}
+
+footer button:hover{
+    background-color: #fff;
+    color: var(--secondary);
+    transition: 0.5s background-color, 0.5s color;
 }
 
 footer hr{
