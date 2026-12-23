@@ -338,8 +338,8 @@ footer button{
 }
 
 footer button:hover{
-    background-color: #fff;
-    color: var(--secondary);
+    background-color: var(--secondary);
+    color: #000;
     transition: 0.5s background-color, 0.5s color;
 }
 
