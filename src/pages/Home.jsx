@@ -17,6 +17,7 @@ export default function Home(){
                 <Box2 />
                 <Box3 />
                 <Sphere />
+                <Sphere2 />
             </Canvas>
         </div>
       </section>
@@ -57,6 +58,15 @@ export default function Home(){
   function Sphere() {
     return (
       <mesh position={[0, 5, -5.7]} rotation={[-2.4, -1.5, 1.4]}>
+        <sphereGeometry />
+        <meshNormalMaterial />
+      </mesh>
+    )
+  }
+
+  function Sphere2() {
+    return (
+      <mesh position={[-5, 0.5, -9.0]} rotation={[-2.4, -1.5, 1.4]}>
         <sphereGeometry />
         <meshNormalMaterial />
       </mesh>
