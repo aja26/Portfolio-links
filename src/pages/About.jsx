@@ -16,6 +16,16 @@ export default function About(){
 
                 <img src="" alt="" />
             </section>
+            <section className="my-process">
+                <h2>My Process</h2>
+                <p>Here's how I approach each project:</p>
+                <ul>
+                    <li>Research and Analysis</li>
+                    <li>Concept Development</li>
+                    <li>Design Implementation</li>
+                    
+                </ul>
+            </section>
         </div>
 
         {/* Overview of process section */}
