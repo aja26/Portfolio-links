@@ -20,6 +20,7 @@ export default function About(){
                 <h2>My Process</h2>
                 <p>Here's how I approach each project:</p>
                 <ul>
+                    {/* design like cards with some graphics perhaps */}
                     <li>Research and Analysis</li>
                     <li>Concept Development</li>
                     <li>Design Implementation</li>
