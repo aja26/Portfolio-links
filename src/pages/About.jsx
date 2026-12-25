@@ -21,10 +21,21 @@ export default function About(){
                 <p>Here's how I approach each project:</p>
                 <ul>
                     {/* design like cards with some graphics perhaps */}
-                    <li>Research and Analysis</li>
-                    <li>Concept Development</li>
-                    <li>Design Implementation</li>
-                    
+                    <li> 
+                        <div className="card">
+                            <h3>Research and Analysis</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div className="card">
+                            <h3>Concept Development</h3>
+                        </div>
+                    </li>
+                    <li>
+                        <div className="card">
+                            <h3>Design Implementation</h3>
+                        </div>
+                    </li>
                 </ul>
             </section>
         </div>
