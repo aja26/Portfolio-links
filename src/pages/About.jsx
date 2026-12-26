@@ -22,17 +22,17 @@ export default function About(){
                 <ul>
                     {/* design like cards with some graphics perhaps */}
                     <li> 
-                        <div className="card">
+                        <div className="card" id="card1">
                             <h3>Research and Analysis</h3>
                         </div>
                     </li>
                     <li>
-                        <div className="card">
+                        <div className="card" id="card2">
                             <h3>Concept Development</h3>
                         </div>
                     </li>
                     <li>
-                        <div className="card">
+                        <div className="card" id="card3">
                             <h3>Design Implementation</h3>
                         </div>
                     </li>
